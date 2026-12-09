@@ -1,8 +1,0 @@
-OPENQASM 3.0;
-include "stdgates.inc";
-qubit[2] q;
-bit[2] c;
-
-cx q[0], q[1];// cnot flips the target when control is 1 
-
-//c = measure q;
